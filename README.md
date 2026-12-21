@@ -32,8 +32,10 @@ Zombie Zarus is a college game development project focused on:
 
 ## 📥 Playable Build
 
-The playable Windows build is available on Google Drive:
-https://drive.google.com/file/d/1AXemvAzeBQC1rGgBi69i4fAQUWL79aSy/view?usp=drivesdk
+The playable Windows build is available on GitHub Releases:
+https://github.com/syedrimaan/zombie-zarus-survival-game/releases
+
+Download ZombieZarus-Playable.zip, extract it, and run UnrealGame.exe
 
 > Note: The full Unreal Engine source project is large, so this repository documents the game, design, and playable build.
 
